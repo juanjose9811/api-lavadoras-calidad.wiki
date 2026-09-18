@@ -13,7 +13,7 @@ Bienvenido a la documentación técnica oficial del sistema backend para la Tien
 A continuación, se presentan los documentos formales de estructuración, calidad e implementación del sistema:
 
 1. [Acuerdo de Niveles de Servicio (SLA)](https://github.com/juanjose9811/api-lavadoras-calidad/blob/main/Acuerdo%20de%20Niveles%20de%20Servicio%20(SLA)%20en%20la%20Implantaci%C3%B3n%20y%20Posimplantaci%C3%B3n..pdf)
-2. [Plan de Implementación ISO/IEC 25010] (https://github.com/juanjose9811/api-lavadoras-calidad/blob/main/Plan%20de%20Implantaci%C3%B3n%20de%20Software%20-%20Est%C3%A1ndar%20ISO-IEC%2025010.pdf)
+2. [Plan de Implementación ISO/IEC 25010](https://github.com/juanjose9811/api-lavadoras-calidad/blob/main/Plan%20de%20Implantaci%C3%B3n%20de%20Software%20-%20Est%C3%A1ndar%20ISO-IEC%2025010.pdf)
 3. [Arquitectura y Documentos Técnicos (Diagramas UML)](https://github.com/juanjose9811/api-lavadoras-calidad/blob/main/Arquitectura%20y%20Documento%20T%C3%A9cnico%20del%20Sistema..pdf)
 4. [Lista de Chequeo de Calidad de Software](https://github.com/juanjose9811/api-lavadoras-calidad/blob/main/Lista%20de%20Chequeo%20de%20Calidad%20del%20Software%20-%20Norma%20ISO-IEC%2025010.pdf)
 5. [Gráfica Comparativa y Plan de Mejoras](https://github.com/juanjose9811/api-lavadoras-calidad/blob/main/Gr%C3%A1fica%20Comparativa%20y%20Plan%20de%20Ejecuci%C3%B3n%20de%20Mejoras..pdf)
